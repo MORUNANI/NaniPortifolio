@@ -23,6 +23,10 @@
   font-size: calc(10px + 2vmin);
   color: white;
 }
+ .hero, .projects {
+  width: 100%;
+  overflow-x: hidden;
+}
 
 .App-link {
   color: #61dafb;
@@ -35,4 +39,5 @@
   to {
     transform: rotate(360deg);
   }
+ 
 }
